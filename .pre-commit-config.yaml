@@ -13,20 +13,20 @@ repos:
 #####
 # Python
 - repo: https://github.com/astral-sh/ruff-pre-commit
-  rev: v0.16.10
+  rev: v0.17.6
   hooks:
     # lint
     - id: ruff-check
     # format
     - id: ruff-format
 - repo: https://github.com/astral-sh/uv-pre-commit
-  rev: 0.12.23
+  rev: 0.13.13
   hooks:
     - id: uv-lock
 #####
 # Bash
 - repo: https://github.com/scop/pre-commit-shfmt
-  rev: v3.14.1-1
+  rev: v3.15.0-1
   hooks:
     - id: shfmt
 #####
